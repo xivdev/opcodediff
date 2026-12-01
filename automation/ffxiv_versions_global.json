@@ -190,5 +190,9 @@
   {
     "retail_version": "7.58",
     "version_string": "2026.11.03.0000.0000"
+  },
+  {
+    "retail_version": "7.58h",
+    "version_string": "2026.11.25.0000.0000"
   }
 ]
